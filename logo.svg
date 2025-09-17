@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Fundo azul escuro naval -->
+  <rect x="0" y="0" width="200" height="200" fill="#1a2847"/>
+  
+  <!-- Logo Transportadora Golden Apple Maringá - Formato original -->
+  <g transform="translate(100, 100)">
+    
+    <!-- Asas douradas (lado esquerdo) - formato original -->
+    <g fill="#ffd700">
+      <rect x="-85" y="-12" width="35" height="3" rx="1.5"/>
+      <rect x="-80" y="-7" width="35" height="3" rx="1.5"/>
+      <rect x="-75" y="-2" width="35" height="3" rx="1.5"/>
+      <rect x="-70" y="3" width="35" height="3" rx="1.5"/>
+      <rect x="-65" y="8" width="35" height="3" rx="1.5"/>
+      <rect x="-60" y="13" width="35" height="3" rx="1.5"/>
+    </g>
+    
+    <!-- Círculo externo branco -->
+    <circle cx="0" cy="0" r="30" fill="none" stroke="#ffffff" stroke-width="4"/>
+    
+    <!-- Círculo interno azul -->
+    <circle cx="0" cy="0" r="26" fill="#1a2847"/>
+    
+    <!-- Maçã Apple - formato original da imagem -->
+    <g>
+      <!-- Folha no topo -->
+      <ellipse cx="6" cy="-16" rx="2" ry="6" fill="#ffffff" transform="rotate(25)"/>
+      
+      <!-- Corpo da maçã - formato Apple original -->
+      <path d="M-16 -2 
+               C-16 -10, -10 -16, 0 -16 
+               C10 -16, 16 -10, 16 -2
+               C16 3, 14 8, 12 12
+               C9 16, 5 18, 0 18
+               C-5 18, -9 16, -12 12
+               C-14 8, -16 3, -16 -2 Z" 
+            fill="#ffffff"/>
+      
+      <!-- Reentrância no topo -->
+      <path d="M-5 -14 C-2 -12, -1 -12, 0 -14 C1 -12, 2 -12, 5 -14" 
+            fill="none" stroke="#1a2847" stroke-width="1.5" stroke-linecap="round"/>
+      
+      <!-- Parte dourada (metade direita) -->
+      <path d="M0 -16 
+               C10 -16, 16 -10, 16 -2
+               C16 3, 14 8, 12 12
+               C9 16, 5 18, 0 18
+               L0 -16 Z" 
+            fill="#ffd700"/>
+    </g>
+  </g>
+</svg>
